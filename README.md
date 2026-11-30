@@ -37,6 +37,7 @@ Agent 會自己把內容抓下來、放到正確的位置，然後照著執行�
 | `seo-reading-experience` | 文章重新編排、加關鍵字 | X-2 |
 | `seo-gsc-ubersuggest-analysis` | 看懂自己網站的搜尋成效 | X-2 |
 | `seo-draft-review` | 文章上線前的驗收排查 | X-2 |
+| `rule-to-cloud-iteration-workflow` | 把規則交給 AI 或雲端長期自動執行的完整閉環：規則定案、本機先實測、獨立模型事後找漏洞、整理驗收表、雲端實作與正式環境驗收、每次執行後自動檢討再迭代；附派工詞、驗收表與事後檢查範本 | 補充 |
 | `admin-tutorial-video` | 把網站後台操作做成真實畫面、推鏡聚光的 MP4 教學影片，含逐句旁白、背景音樂、手機畫面與互動教學頁 | 補充 |
 
 ## 幾件要先知道的事
